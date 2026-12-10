@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.moh7700moh.EyeForBattery</id>
+  <name>EyeForBattery</name>
+  <summary>Monitor Bluetooth and laptop battery levels in real time</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <developer id="io.github.moh7700moh">
+    <name>randomdev</name>
+  </developer>
+
+  <description>
+    <p>
+      EyeForBattery gives you an instant, clean overview of your Linux PC and paired Bluetooth devices—including headphones, earbuds, wireless mice, keyboards, game controllers, and phones.
+    </p>
+    <ul>
+      <li>Real-time battery percentages and charging status indicators</li>
+      <li>One-click Connect and Disconnect controls for paired Bluetooth devices</li>
+      <li>Automatic device-type icons and optional low-battery desktop notifications</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.github.moh7700moh.EyeForBattery.desktop</launchable>
+
+  <url type="homepage">https://github.com{USER}/EyeForBattery</url>
+  <url type="bugtracker">https://github.com{USER}/EyeForBattery/issues</url>
+
+  <releases>
+    <release version="1.0.0" date="2026-12-09">
+      <description>
+        <p>Initial release of EyeForBattery.</p>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1" />
+</component>

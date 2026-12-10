@@ -1,0 +1,33 @@
+app-id: io.github.moh7700moh.EyeForBattery
+runtime: org.freedesktop.Platform
+runtime-version: '24.08'
+sdk: org.freedesktop.Sdk
+command: EyeForBattery
+
+finish-args:
+  - --share=ipc
+  - --socket=x11
+  - --socket=wayland
+  - --device=dri
+  - --system-talk-name=org.freedesktop.UPower
+  - --system-talk-name=org.bluez
+  - --talk-name=org.freedesktop.Notifications
+
+modules:
+  - name: eyeforbattery
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 EyeForBattery /app/bin/EyeForBattery
+      - install -Dm644 io.github.moh7700moh.EyeForBattery.desktop /app/share/applications/io.github.moh7700moh.EyeForBattery.desktop
+      - install -Dm644 io.github.moh7700moh.EyeForBattery.metainfo.xml /app/share/metainfo/io.github.moh7700mohEyeForBattery.metainfo.xml
+      - install -Dm644 logoeye.svg /app/share/icons/hicolor/scalable/apps/io.github.moh7700moh.EyeForBattery.svg
+    sources:
+      - type: archive
+        url: https://github.com{url: https://github.com/moh7700moh/EyeForBattery/releases/download/v1.0.0/EyeForBattery-Linux-x86_64.tar.gz}/EyeForBattery/releases/download/v1.0.0/EyeForBattery-Linux-x86_64.tar.gz
+        sha256: 190858b57df0003dcc589fa07c8001f8b1eebe50ebb7ae38553ea7f96e46bc02 
+      - type: file
+        path: io.github.moh7700moh.EyeForBattery.desktop
+      - type: file
+        path: io.github.moh7700moh.EyeForBattery.metainfo.xml
+      - type: file
+        path: logoeye.svg

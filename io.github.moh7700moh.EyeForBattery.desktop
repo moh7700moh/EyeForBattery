@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=EyeForBattery
+Comment=Monitor battery levels and charging status of your PC and Bluetooth devices
+Exec=EyeForBattery
+Icon=io.github.moh7700moh.EyeForBattery
+Terminal=false
+Type=Application
+Categories=Utility;System;
+Keywords=battery;bluetooth;power;charge;
